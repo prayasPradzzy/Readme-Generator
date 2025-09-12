@@ -10,7 +10,7 @@ const ReadmeGenerator = () => {
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
 
-  const API_BASE_URL = 'http://localhost:5000/api';
+  const API_BASE_URL = 'https://readme-generator-byte.onrender.com/api';
 
   const validateRepoUrl = (url) => {
     const githubRepoRegex = /^https?:\/\/github\.com\/[^\/]+\/[^\/]+\/?$/;
